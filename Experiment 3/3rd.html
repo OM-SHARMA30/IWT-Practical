@@ -1,1 +1,86 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSE Department - Chitkara University</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #eef1f6; }
+        header { background: #7a1020; color: white; padding: 15px 30px; display: flex; align-items: center; gap: 20px; }
+        header img { background: white; padding: 5px; height: 55px; }
+        nav { background: #222; padding: 10px 30px; }
+        nav a { color: white; margin-right: 20px; text-decoration: none; }
+        .wrap { display: flex; gap: 20px; padding: 20px 30px; }
+        main { flex: 3; }
+        aside { flex: 1; background: #fff; padding: 15px; border-left: 5px solid #7a1020; }
+        section, article { background: white; padding: 15px; margin-bottom: 15px; }
+        article { box-sizing: border-box; display: inline-block; width: 45%; vertical-align: top; margin-right: 2%; }
+        article img { width: 100%; }
+        footer { background: #222; color: #ddd; text-align: center; padding: 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Chitkara logo">
+        <div>
+            <h1>Department of Computer Science &amp; Engineering</h1>
+            <p>Chitkara University, Punjab</p>
+        </div>
+    </header>
+ 
+    <nav>
+        <a href="#about">About</a>
+        <a href="#labs">Laboratories</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+    </nav>
+ 
+    <div class="wrap">
+        <main>
+            <section id="about">
+                <h2>About the Department</h2>
+                <p>The department prepares industry-ready engineers by teaching programming, data structures, web technologies and client-server systems.</p>
+                <img src="images/campus.jpg" alt="Campus building" width="100%">
+            </section>
+ 
+            <section id="labs">
+                <h2>Laboratories</h2>
+                <article>
+                    <h3>Programming Lab</h3>
+                    <img src="images/lab.jpg" alt="Programming laboratory">
+                    <p>Modern computers for C and web development.</p>
+                </article>
+                <article>
+                    <h3>Central Library</h3>
+                    <img src="images/library.jpg" alt="Library shelves">
+                    <p>Thousands of books and e-journals for students.</p>
+                </article>
+            </section>
+ 
+            <section id="events">
+                <h2>Upcoming Events</h2>
+                <article>
+                    <h3>Hackathon 2026</h3>
+                    <img src="images/hackathon.jpg" alt="Hackathon poster">
+                </article>
+                <article>
+                    <h3>Tech Fest</h3>
+                    <img src="images/techfest.jpg" alt="Tech fest poster">
+                </article>
+            </section>
+        </main>
+ 
+        <aside>
+            <h3>Quick Facts</h3>
+            <p>Submitted By: Om Sharma</p>
+            <p>Roll No: 2610990906</p>
+            <p>Programme: B.E. (CSE)</p>
+            <p>Semester: 1st</p>
+            <img src="images/city.jpg" alt="City view" width="100%">
+        </aside>
+    </div>
+ 
+    <footer id="contact">
+        <p>&copy; 2026 Dept. of CSE, Chitkara University | om0906.becse@chitkara.edu.in</p>
+    </footer>
+</body>
+</html>
