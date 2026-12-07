@@ -1,1 +1,3 @@
+Aim: Create a basic HTML5 webpage for a personal profile.
 
+Objective: Demonstrate HTML5 document structure along with headings, paragraphs, text formatting, comments, and hyperlinks
