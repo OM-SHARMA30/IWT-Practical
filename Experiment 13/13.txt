@@ -1,1 +1,3 @@
+Aim: Design a product/service card layout using the CSS Box Model.
 
+Objective: Control spacing and dimensions using margins, padding, borders, backgrounds, width, height, and the box-sizing property.
