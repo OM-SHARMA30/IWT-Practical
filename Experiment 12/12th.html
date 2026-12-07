@@ -1,1 +1,53 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile - Selectors</title>
+    <style>
+        /* Element selector */
+        h1 { color: #1a3c7a; }
+        /* Inheritance: children inherit font from body */
+        body { font-family: Verdana, sans-serif; color: #333; background: #f2f5fa; }
+        /* Class selector */
+        .info { background: #fff; padding: 10px; margin: 8px 0; border-left: 5px solid #1a3c7a; }
+        /* ID selector */
+        #photo { border: 4px solid #1a3c7a; width: 140px; height: 170px; }
+        /* Attribute selector */
+        a[target="_blank"] { color: crimson; font-weight: bold; }
+        input[type="text"] { border: 2px solid green; padding: 5px; }
+        /* Combined (descendant, child, group) selectors */
+        .info p { margin: 4px 0; }
+        div > h3 { color: darkorange; }
+        h2, h3 { font-family: Georgia, serif; }
+        /* Specificity: element < class < id */
+        p { color: black; }
+        .highlight { color: blue; }
+        #special { color: green; }
+    </style>
+</head>
+<body>
+    <h1>Student Profile</h1>
+    <img id="photo" src="2610990906.jpg" alt="Student photo">
+ 
+    <div class="info">
+        <h3>Personal Details</h3>
+        <p>Name: Om Sharma</p>
+        <p>Roll No: 2610990906</p>
+        <p>Programme: B.E. (CSE)</p>
+    </div>
+ 
+    <div class="info">
+        <h3>Specificity Demo</h3>
+        <p>Element selector only (black)</p>
+        <p class="highlight">Class beats element (blue)</p>
+        <p class="highlight" id="special">ID beats class and element (green)</p>
+    </div>
+ 
+    <div class="info">
+        <h3>Attribute Selectors</h3>
+        <p><a href="https://github.com" target="_blank">External link (opens in new tab)</a></p>
+        <p><a href="#">Internal link (default style)</a></p>
+        <input type="text" value="Text input styled by attribute">
+    </div>
+</body>
+</html>
