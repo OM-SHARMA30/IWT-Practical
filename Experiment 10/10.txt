@@ -1,1 +1,3 @@
+Aim: Improve the college/student portal webpage for web accessibility.
 
+Objective: Incorporate semantic HTML, meaningful labels, alternative text for images, accessible form controls, and keyboard-friendly navigation for broader usability.
