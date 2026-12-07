@@ -1,1 +1,3 @@
+Aim: Create a responsive news portal webpage for mobile phones, tablets, and desktops.
 
+Objective: Implement viewport units, relative units, breakpoints, and media queries to adapt the layout across screen sizes.
