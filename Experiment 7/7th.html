@@ -1,1 +1,39 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form with Validation</title>
+</head>
+<body>
+<div>
+    <h2 align="center">Student Registration (Validated)</h2>
+    <form action="#" method="post">
+        <br><label>Full Name (required, min 3 letters):</label><br>
+        <input type="text" name="name" required minlength="3" maxlength="40">
+ 
+        <br><label>Email (valid email format):</label><br>
+        <input type="email" name="email" required>
+ 
+        <br><label>Mobile Number (10 digits, pattern):</label><br>
+        <input type="text" name="mobile" required pattern="[6-9][0-9]{9}" title="Enter a 10 digit mobile number starting with 6-9">
+ 
+        <br><label>Roll Number (10 digits):</label><br>
+        <input type="text" name="roll" required pattern="[0-9]{10}" maxlength="10">
+ 
+        <br><label>Age (min 17, max 30):</label><br>
+        <input type="number" name="age" required min="17" max="30">
+ 
+        <br><label>Password (min 8 characters):</label><br>
+        <input type="password" name="pass" required minlength="8" maxlength="16">
+ 
+        <br><label>Date of Birth:</label><br>
+        <input type="date" name="dob" required min="1990-01-01" max="2010-12-31">
+ 
+        <br><label>Website (optional URL):</label><br>
+        <input type="url" name="site" placeholder="https://example.com">
+ 
+        <button type="submit">Submit</button>
+    </form>
+</div>
+</body>
+</html>
