@@ -1,1 +1,60 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Viewport meta tag makes the page responsive on phones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily News Portal</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: Georgia, serif; background: #f4f4f4; font-size: 1rem; }
+        header { background: #111; color: white; text-align: center; padding: 3vh 5vw; }
+        header h1 { font-size: 2.2rem; margin: 0; }
+        nav { background: #c00; display: flex; flex-wrap: wrap; justify-content: center; }
+        nav a { color: white; text-decoration: none; padding: 12px 20px; }
+        .page { width: 92%; max-width: 1100px; margin: 20px auto; display: flex; gap: 20px; }
+        .news { flex: 3; display: flex; flex-wrap: wrap; gap: 15px; }
+        .story { background: white; padding: 10px; flex: 1 1 28%; }
+        .story img { width: 100%; }
+        .story h3 { font-size: 1.1rem; }
+        .top { flex: 1 1 100%; }
+        .top img { max-height: 280px; }
+        .side { flex: 1; background: white; padding: 15px; }
+        footer { background: #111; color: #ccc; text-align: center; padding: 15px; }
+ 
+        /* Tablet */
+        @media (max-width: 900px) {
+            .story { flex: 1 1 40%; }
+            .page { flex-direction: column; }
+        }
+        /* Mobile */
+        @media (max-width: 600px) {
+            .story { flex: 1 1 100%; }
+            header h1 { font-size: 1.5rem; }
+            nav a { padding: 8px 12px; }
+        }
+    </style>
+</head>
+<body>
+    <header><h1>THE DAILY CHRONICLE</h1><p>Friday, 4 December 2026</p></header>
+    <nav><a href="#">Home</a><a href="#">India</a><a href="#">Sports</a><a href="#">Technology</a><a href="#">Business</a></nav>
+ 
+    <div class="page">
+        <div class="news">
+            <div class="story top">
+                <img src="images/city.jpg" alt="Top story">
+                <h2>Smart City Summit Begins With Record Attendance</h2>
+                <p>Leaders from across the country gather to discuss technology and sustainable urban growth.</p>
+            </div>
+            <div class="story"><img src="images/news1.jpg" alt="Markets"><h3>Markets Rally on Strong Earnings</h3><p>Benchmark indices close higher.</p></div>
+            <div class="story"><img src="images/news2.jpg" alt="Sports"><h3>Home Team Wins Season Opener</h3><p>A thrilling match ends in victory.</p></div>
+            <div class="story"><img src="images/news3.jpg" alt="Science"><h3>New Discovery in Space Science</h3><p>Researchers share exciting results.</p></div>
+        </div>
+        <aside class="side">
+            <h3>Trending</h3>
+            <ol><li>Web trends of 2026</li><li>Campus placement drive</li><li>Weather alert issued</li><li>Cricket series preview</li></ol>
+        </aside>
+    </div>
+    <footer>&copy; 2026 The Daily Chronicle</footer>
+</body>
+</html>
