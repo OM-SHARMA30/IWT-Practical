@@ -1,1 +1,3 @@
+Aim: Prepare an online college course webpage with metadata and SEO essentials.
 
+Objective: Configure meta tags, favicon, page title, semantic elements, headings, and basic search engine optimization practices.
