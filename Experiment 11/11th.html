@@ -1,1 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Types Demo</title>
+ 
+    <!-- 1. External CSS -->
+    <link rel="stylesheet" href="style.css">
+ 
+    <!-- 2. Internal CSS -->
+    <style>
+        h2 {
+            color: darkgreen;
+            font-family: Georgia, serif;
+            border-bottom: 3px solid darkgreen;
+        }
+        .internal-box {
+            background-color: #e3f6e3;
+            padding: 15px;
+            width: 60%;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Types of CSS</h1>
+    <img src="images/campus.jpg" alt="Campus" width="350">
+ 
+    <!-- 3. Inline CSS -->
+    <p style="color: red; font-size: 22px; text-align: center; background-color: #fff0f0;">
+        This paragraph is styled with INLINE CSS (style attribute).
+    </p>
+ 
+    <h2>Internal CSS</h2>
+    <div class="internal-box">
+        This box is styled using the &lt;style&gt; tag in the head section. Colour uses hex, units use px and %.
+    </div>
+ 
+    <h2>External CSS</h2>
+    <p class="external">
+        This paragraph is styled from the external file style.css using a class selector.
+        Typography: <span class="big">large</span> text, <span class="small">small</span> text and
+        <span class="spaced">letter spacing</span>.
+    </p>
+    <p id="grad">Background created with CSS gradient</p>
+</body>
+</html>
+ 
 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf9ee;
+    margin: 30px;
+}
+h1 {
+    color: navy;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+.external {
+    color: rgb(120, 40, 160);
+    font-size: 1.2em;
+    line-height: 1.8;
+    border-left: 6px solid rgb(120, 40, 160);
+    padding-left: 12px;
+}
+.big   { font-size: 28px; font-weight: bold; }
+.small { font-size: 12px; }
+.spaced { letter-spacing: 5px; text-decoration: underline; }
+#grad {
+    background: linear-gradient(to right, #ff9966, #ff5e62);
+    color: white;
+    padding: 15px;
+    font-size: 20px;
+    width: 60%;
