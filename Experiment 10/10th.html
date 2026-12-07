@@ -1,1 +1,60 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal</title>
+</head>
+<body>
+    <a href="#main">Skip to main content</a>
+ 
+    <header>
+        <h1>Student Portal</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#main">Home</a></li>
+                <li><a href="#gallery">Campus</a></li>
+                <li><a href="#contact">Contact Form</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+    <main id="main">
+        <section id="gallery">
+            <h2>Our Campus</h2>
+            <figure>
+                <img src="images/campus.jpg" alt="Red brick university building with a green lawn in front" width="420">
+                <figcaption>Fig 1: Main academic block</figcaption>
+            </figure>
+            <figure>
+                <img src="images/library.jpg" alt="Library shelves filled with colourful books" width="420">
+                <figcaption>Fig 2: Central library</figcaption>
+            </figure>
+        </section>
+ 
+        <section id="contact">
+            <h2>Contact Form</h2>
+            <form>
+                <fieldset>
+                    <legend>Personal Details</legend>
+                    <label for="fn">Full name (required):</label><br>
+                    <input type="text" id="fn" name="fn" required><br><br>
+                    <label for="em">Email address:</label><br>
+                    <input type="email" id="em" name="em"><br><br>
+                    <label for="dept">Department:</label><br>
+                    <select id="dept" name="dept" title="Select your department">
+                        <option>CSE</option>
+                        <option>ECE</option>
+                    </select>
+                </fieldset>
+                <br>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p>Press the Tab key to move between links and form fields. All images have alternative text.</p>
+    </footer>
+</body>
+</html>
