@@ -1,1 +1,3 @@
+Aim: Enhance the student registration form with client-side HTML5 validation.
 
+Objective: Apply validation attributes such as required, pattern, min, max, minlength, maxlength, and email to enforce valid input.
