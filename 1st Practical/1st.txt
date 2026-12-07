@@ -1,3 +1,9 @@
+Aim: Understand the client–server architecture and how web browsers and servers communicate over the web.
+
+Objective: Identify the roles of clients and servers, trace the request–response workflow, and distinguish between frontend and backend responsibilities.
+
+
+
 EXPERIMENT NO. 1: CLIENT-SERVER ARCHITECTURE AND HTTP OBSERVATION
 
 
