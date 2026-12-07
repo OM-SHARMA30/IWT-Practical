@@ -1,1 +1,3 @@
+Aim: Create and style a webpage using inline, internal, and external CSS.
 
+Objective: Demonstrate CSS syntax, selectors, colors, units, typography, and basic text styling across stylesheet types.
