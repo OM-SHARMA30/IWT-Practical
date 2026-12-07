@@ -1,1 +1,46 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+<body>
+<div>
+    <img src="images/logo.png" alt="Chitkara logo" height="50">
+    <h2 align="center">Student Registration Portal</h2>
+    <form action="#" method="post">
+        <br><label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Enter your full name">
+ 
+        <br><label>Email:</label>
+        <input type="email" name="email" placeholder="name@chitkara.edu.in">
+ 
+        <br><label>Password:</label>
+        <input type="password" name="pass" placeholder="Create a password">
+ 
+        <br><label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other<br><br>
+ 
+        <br><label>Course:</label>
+        <select name="course">
+            <option>B.E. (CSE)</option>
+            <option>B.E. (ECE)</option>
+            <option>B.E. (Mechanical)</option>
+        </select>
+ 
+        <br><label>Interests:</label><br>
+        <input type="checkbox" name="int" value="web"> Web Development
+        <input type="checkbox" name="int" value="ai"> AI
+        <input type="checkbox" name="int" value="games"> Games<br><br>
+ 
+        <br><label>Address:</label>
+        <textarea name="address" rows="3" cols="40" placeholder="Enter your address"></textarea>
+ 
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+</div>
+</body>
+</html>
