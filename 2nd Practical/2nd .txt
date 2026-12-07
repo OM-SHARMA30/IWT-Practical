@@ -1,1 +1,59 @@
+Aim: Observe and inspect HTTP requests and responses of a webpage using Browser Developer Tools.
 
+Objective: Use the browser's Developer Tools to examine HTTP methods, status codes, request/response headers, and payloads during webpage loading.
+
+<!DOCTYPE html><html><head><meta charset="UTF-8"><style>
+body{font-family:Arial,sans-serif;background:#fff;margin:0;padding:25px;width:1000px}
+h2{color:#1a3c7a;margin:0 0 10px}
+.row{display:flex;align-items:center;justify-content:space-between;margin:10px 0 30px}
+.box{width:190px;text-align:center;padding:18px 8px;border-radius:10px;color:#fff;font-weight:bold}
+.c{background:#2a6fdb}.s{background:#2e8b57}.i{background:#e08a1e;border-radius:50%;width:150px;height:150px;display:flex;align-items:center;justify-content:center}
+.arrow{flex:1;text-align:center;font-size:14px;color:#333}
+.arrow b{display:block;font-size:26px;color:#b23a14}
+.dev{font-size:46px}
+.cycle{display:flex;gap:12px}
+.step{flex:1;border:2px solid #1a3c7a;border-radius:8px;padding:10px;font-size:14px;background:#eef3fd}
+.step h4{margin:0 0 6px;color:#1a3c7a}
+pre{background:#1e1e1e;color:#d6f5d6;padding:12px;border-radius:6px;font-size:13px;margin:0;width:48%}
+.two{display:flex;justify-content:space-between}
+</style></head><body>
+<h2>Client-Server Architecture</h2>
+<div class="row">
+ <div class="box c"><div class="dev">&#128187; &#128241;</div>CLIENT<br><small>Browser (Chrome, Firefox)</small></div>
+ <div class="arrow"><b>&#10230;</b>HTTP Request (GET /index.html)</div>
+ <div class="box i">INTERNET<br>DNS / Routers</div>
+ <div class="arrow"><b>&#10229;</b>HTTP Response (200 OK + HTML)</div>
+ <div class="box s"><div class="dev">&#128421;</div>SERVER<br><small>Web server stores the website</small></div>
+</div>
+<h2>HTTP Request - Response Cycle</h2>
+<div class="cycle">
+ <div class="step"><h4>1. User Action</h4>User types a URL or clicks a link.</div>
+ <div class="step"><h4>2. DNS Lookup</h4>Domain name is converted to an IP address.</div>
+ <div class="step"><h4>3. Request</h4>Browser sends GET request with headers.</div>
+ <div class="step"><h4>4. Processing</h4>Server finds the file or runs scripts.</div>
+ <div class="step"><h4>5. Response</h4>Server sends status code, headers and body.</div>
+ <div class="step"><h4>6. Rendering</h4>Browser renders HTML, CSS and images.</div>
+</div>
+<h2 style="margin-top:30px">Sample HTTP Messages (as seen in Developer Tools &rarr; Network tab)</h2>
+<div class="two">
+<pre>GET /index.html HTTP/1.1
+Host: www.chitkara.edu.in
+User-Agent: Mozilla/5.0 (Windows NT 10.0)
+Accept: text/html
+Accept-Language: en-US,en;q=0.9
+Connection: keep-alive</pre>
+<pre>HTTP/1.1 200 OK
+Date: Fri, 04 Dec 2026 10:30:00 GMT
+Server: nginx
+Content-Type: text/html; charset=UTF-8
+Content-Length: 18452
+Cache-Control: max-age=3600</pre>
+</div>
+<h2 style="margin-top:30px">Common HTTP Status Codes</h2>
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%;font-size:15px">
+<tr style="background:#1a3c7a;color:#fff"><th>Code</th><th>Meaning</th><th>Code</th><th>Meaning</th></tr>
+<tr><td>200</td><td>OK - request succeeded</td><td>404</td><td>Not Found</td></tr>
+<tr><td>301</td><td>Moved Permanently</td><td>403</td><td>Forbidden</td></tr>
+<tr><td>304</td><td>Not Modified (cached)</td><td>500</td><td>Internal Server Error</td></tr>
+</table>
+</body></html>
