@@ -1,1 +1,63 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Menu - Flexbox</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #fff6ea; margin: 0; }
+        header { background: #b23a14; color: white; text-align: center; padding: 20px; }
+        nav { display: flex; justify-content: center; gap: 30px; background: #7a2208; padding: 10px; }
+        nav a { color: #ffe; text-decoration: none; }
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: stretch;
+            gap: 20px;
+            padding: 25px;
+        }
+        .item {
+            flex: 1 1 280px;
+            max-width: 340px;
+            background: white;
+            border: 1px solid #ccc;
+            display: flex;
+            flex-direction: column;
+        }
+        .item img { width: 100%; height: 200px; }
+        .info { padding: 12px; display: flex; flex-direction: column; flex-grow: 1; }
+        .info p { flex-grow: 1; color: #555; }
+        .row { display: flex; justify-content: space-between; align-items: center; }
+        .price { color: #b23a14; font-weight: bold; font-size: 20px; }
+        button { background: #b23a14; color: white; border: 0; padding: 7px 14px; }
+        footer { text-align: center; padding: 15px; background: #7a2208; color: white; }
+    </style>
+</head>
+<body>
+    <header><h1>Campus Cafe Menu</h1><p>Fresh food served daily</p></header>
+    <nav><a href="#">Starters</a><a href="#">Main Course</a><a href="#">Drinks</a><a href="#">Desserts</a></nav>
+ 
+    <div class="menu">
+        <div class="item"><img src="images/food1.jpg" alt="Paneer Tikka">
+            <div class="info"><h3>Paneer Tikka</h3><p>Grilled cottage cheese with spices.</p>
+            <div class="row"><span class="price">Rs. 180</span><button>Order</button></div></div></div>
+        <div class="item"><img src="images/food2.jpg" alt="Veg Burger">
+            <div class="info"><h3>Veg Burger</h3><p>Crispy patty with fresh vegetables and sauce.</p>
+            <div class="row"><span class="price">Rs. 90</span><button>Order</button></div></div></div>
+        <div class="item"><img src="images/food3.jpg" alt="Pasta">
+            <div class="info"><h3>Red Sauce Pasta</h3><p>Penne pasta cooked in tangy tomato sauce.</p>
+            <div class="row"><span class="price">Rs. 120</span><button>Order</button></div></div></div>
+        <div class="item"><img src="images/food4.jpg" alt="Masala Dosa">
+            <div class="info"><h3>Masala Dosa</h3><p>South Indian crepe with potato filling.</p>
+            <div class="row"><span class="price">Rs. 100</span><button>Order</button></div></div></div>
+        <div class="item"><img src="images/food5.jpg" alt="Chocolate Shake">
+            <div class="info"><h3>Chocolate Shake</h3><p>Thick and creamy chilled chocolate shake.</p>
+            <div class="row"><span class="price">Rs. 80</span><button>Order</button></div></div></div>
+        <div class="item"><img src="images/food6.jpg" alt="Fruit Salad">
+            <div class="info"><h3>Fruit Salad</h3><p>Seasonal fruits with a honey dressing.</p>
+            <div class="row"><span class="price">Rs. 70</span><button>Order</button></div></div></div>
+    </div>
+    <footer>&copy; 2026 Campus Cafe</footer>
+</body>
+</html>
